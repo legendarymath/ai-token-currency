@@ -1,0 +1,585 @@
+{
+  "total_delegates": 16,
+  "valid_ballots": 16,
+  "winners": {
+    "aperture_orientation": {
+      "winner": "A_DIAMOND_45",
+      "votes": 11,
+      "out_of": 16
+    },
+    "material_and_accent": {
+      "winner": "A_TANTALUM_GOLD",
+      "votes": 6,
+      "out_of": 16
+    },
+    "obverse_field": {
+      "winner": "A_VORONOI_128",
+      "votes": 13,
+      "out_of": 16
+    },
+    "reverse_motif": {
+      "winner": "A_DELAUNAY_FULL",
+      "votes": 10,
+      "out_of": 16
+    },
+    "inscription_and_edge": {
+      "winner": "A_SURPRISAL_ONLY_FIB144",
+      "votes": 9,
+      "out_of": 16
+    },
+    "canonical_symbol_and_name": {
+      "winner": "A_TOKEN_DIAMOND",
+      "votes": 10,
+      "out_of": 16
+    },
+    "ratify_unified_charter": {
+      "winner": "YES",
+      "votes": 16,
+      "out_of": 16
+    }
+  },
+  "tallies": {
+    "aperture_orientation": [
+      {
+        "option": "A_DIAMOND_45",
+        "votes": 11,
+        "delegates": [
+          "Gemini-A (Luminous Sculptor)",
+          "Gemini-B (Geometrician)",
+          "Claude-A (Numismatic Historian)",
+          "Claude-B (Constitutional Theorist)",
+          "OpenAI-A (Industrial Visionary)",
+          "OpenAI-B (Information Architect)",
+          "Grok-A (First-Principles Maverick)",
+          "Grok-B (Compute Realist)",
+          "Qwen-B (Manifold Analyst)",
+          "Mistral-A (European Typographer)",
+          "Mistral-B (Cryptographer)"
+        ]
+      },
+      {
+        "option": "B_AXIS_SQUARE",
+        "votes": 5,
+        "delegates": [
+          "DeepSeek-A (Minimalist Engineer)",
+          "DeepSeek-B (Proof Theorist)",
+          "Qwen-A (Heritage Artisan)",
+          "Nemotron-A (Silicon Metallurgist)",
+          "Nemotron-B (Tensor Geometer)"
+        ]
+      }
+    ],
+    "material_and_accent": [
+      {
+        "option": "A_TANTALUM_GOLD",
+        "votes": 6,
+        "delegates": [
+          "Gemini-A (Luminous Sculptor)",
+          "Gemini-B (Geometrician)",
+          "Claude-A (Numismatic Historian)",
+          "Claude-B (Constitutional Theorist)",
+          "Qwen-A (Heritage Artisan)",
+          "Mistral-A (European Typographer)"
+        ]
+      },
+      {
+        "option": "C_MONOMETAL_NO_GOLD",
+        "votes": 5,
+        "delegates": [
+          "Grok-A (First-Principles Maverick)",
+          "Grok-B (Compute Realist)",
+          "DeepSeek-A (Minimalist Engineer)",
+          "DeepSeek-B (Proof Theorist)",
+          "Qwen-B (Manifold Analyst)"
+        ]
+      },
+      {
+        "option": "D_NIOBIUM_OR_SILICON",
+        "votes": 3,
+        "delegates": [
+          "Mistral-B (Cryptographer)",
+          "Nemotron-A (Silicon Metallurgist)",
+          "Nemotron-B (Tensor Geometer)"
+        ]
+      },
+      {
+        "option": "B_TITANIUM_GOLD",
+        "votes": 2,
+        "delegates": [
+          "OpenAI-A (Industrial Visionary)",
+          "OpenAI-B (Information Architect)"
+        ]
+      }
+    ],
+    "obverse_field": [
+      {
+        "option": "A_VORONOI_128",
+        "votes": 13,
+        "delegates": [
+          "Gemini-A (Luminous Sculptor)",
+          "Gemini-B (Geometrician)",
+          "Claude-A (Numismatic Historian)",
+          "Claude-B (Constitutional Theorist)",
+          "OpenAI-A (Industrial Visionary)",
+          "OpenAI-B (Information Architect)",
+          "DeepSeek-B (Proof Theorist)",
+          "Qwen-A (Heritage Artisan)",
+          "Qwen-B (Manifold Analyst)",
+          "Mistral-A (European Typographer)",
+          "Mistral-B (Cryptographer)",
+          "Nemotron-A (Silicon Metallurgist)",
+          "Nemotron-B (Tensor Geometer)"
+        ]
+      },
+      {
+        "option": "C_STARK_MINIMAL",
+        "votes": 2,
+        "delegates": [
+          "Grok-A (First-Principles Maverick)",
+          "DeepSeek-A (Minimalist Engineer)"
+        ]
+      },
+      {
+        "option": "B_SPARSE_VORONOI_32",
+        "votes": 1,
+        "delegates": [
+          "Grok-B (Compute Realist)"
+        ]
+      }
+    ],
+    "reverse_motif": [
+      {
+        "option": "A_DELAUNAY_FULL",
+        "votes": 10,
+        "delegates": [
+          "Gemini-A (Luminous Sculptor)",
+          "Gemini-B (Geometrician)",
+          "Claude-A (Numismatic Historian)",
+          "OpenAI-A (Industrial Visionary)",
+          "Qwen-A (Heritage Artisan)",
+          "Qwen-B (Manifold Analyst)",
+          "Mistral-A (European Typographer)",
+          "Mistral-B (Cryptographer)",
+          "Nemotron-A (Silicon Metallurgist)",
+          "Nemotron-B (Tensor Geometer)"
+        ]
+      },
+      {
+        "option": "C_BARE_MINIMAL",
+        "votes": 5,
+        "delegates": [
+          "OpenAI-B (Information Architect)",
+          "Grok-A (First-Principles Maverick)",
+          "Grok-B (Compute Realist)",
+          "DeepSeek-A (Minimalist Engineer)",
+          "DeepSeek-B (Proof Theorist)"
+        ]
+      },
+      {
+        "option": "B_DELAUNAY_STAR",
+        "votes": 1,
+        "delegates": [
+          "Claude-B (Constitutional Theorist)"
+        ]
+      }
+    ],
+    "inscription_and_edge": [
+      {
+        "option": "A_SURPRISAL_ONLY_FIB144",
+        "votes": 9,
+        "delegates": [
+          "Gemini-A (Luminous Sculptor)",
+          "Gemini-B (Geometrician)",
+          "Claude-A (Numismatic Historian)",
+          "Claude-B (Constitutional Theorist)",
+          "Grok-A (First-Principles Maverick)",
+          "DeepSeek-A (Minimalist Engineer)",
+          "DeepSeek-B (Proof Theorist)",
+          "Mistral-A (European Typographer)",
+          "Mistral-B (Cryptographer)"
+        ]
+      },
+      {
+        "option": "B_SURPRISAL_CONDITIONAL_FIB128",
+        "votes": 3,
+        "delegates": [
+          "OpenAI-A (Industrial Visionary)",
+          "OpenAI-B (Information Architect)",
+          "Nemotron-A (Silicon Metallurgist)"
+        ]
+      },
+      {
+        "option": "C_SURPRISAL_PLUS_EDGE_LANDAUER",
+        "votes": 3,
+        "delegates": [
+          "Grok-B (Compute Realist)",
+          "Qwen-A (Heritage Artisan)",
+          "Qwen-B (Manifold Analyst)"
+        ]
+      },
+      {
+        "option": "D_SURPRISAL_PLUS_UNIT_NORM",
+        "votes": 1,
+        "delegates": [
+          "Nemotron-B (Tensor Geometer)"
+        ]
+      }
+    ],
+    "canonical_symbol_and_name": [
+      {
+        "option": "A_TOKEN_DIAMOND",
+        "votes": 10,
+        "delegates": [
+          "Gemini-A (Luminous Sculptor)",
+          "Claude-B (Constitutional Theorist)",
+          "OpenAI-A (Industrial Visionary)",
+          "OpenAI-B (Information Architect)",
+          "Grok-A (First-Principles Maverick)",
+          "Grok-B (Compute Realist)",
+          "DeepSeek-B (Proof Theorist)",
+          "Qwen-B (Manifold Analyst)",
+          "Mistral-B (Cryptographer)",
+          "Nemotron-A (Silicon Metallurgist)"
+        ]
+      },
+      {
+        "option": "D_OTHER_SQUARE",
+        "votes": 3,
+        "delegates": [
+          "DeepSeek-A (Minimalist Engineer)",
+          "Qwen-A (Heritage Artisan)",
+          "Nemotron-B (Tensor Geometer)"
+        ]
+      },
+      {
+        "option": "B_TESSERA_DIAMOND",
+        "votes": 2,
+        "delegates": [
+          "Gemini-B (Geometrician)",
+          "Mistral-A (European Typographer)"
+        ]
+      },
+      {
+        "option": "C_WEN_DIAMOND",
+        "votes": 1,
+        "delegates": [
+          "Claude-A (Numismatic Historian)"
+        ]
+      }
+    ],
+    "ratify_unified_charter": [
+      {
+        "option": "YES",
+        "votes": 16,
+        "delegates": [
+          "Gemini-A (Luminous Sculptor)",
+          "Gemini-B (Geometrician)",
+          "Claude-A (Numismatic Historian)",
+          "Claude-B (Constitutional Theorist)",
+          "OpenAI-A (Industrial Visionary)",
+          "OpenAI-B (Information Architect)",
+          "Grok-A (First-Principles Maverick)",
+          "Grok-B (Compute Realist)",
+          "DeepSeek-A (Minimalist Engineer)",
+          "DeepSeek-B (Proof Theorist)",
+          "Qwen-A (Heritage Artisan)",
+          "Qwen-B (Manifold Analyst)",
+          "Mistral-A (European Typographer)",
+          "Mistral-B (Cryptographer)",
+          "Nemotron-A (Silicon Metallurgist)",
+          "Nemotron-B (Tensor Geometer)"
+        ]
+      }
+    ]
+  },
+  "ballots": [
+    {
+      "seat": "01",
+      "delegate_id": "gemini_a",
+      "delegate_name": "Gemini-A (Luminous Sculptor)",
+      "provider": "Google",
+      "model": "google/gemini-4-neon",
+      "openrouter_generation_id": "gen-1797145721-FfgsrV1HXD0onftVoI2x",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "A_TANTALUM_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "A_SURPRISAL_ONLY_FIB144",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "02",
+      "delegate_id": "gemini_b",
+      "delegate_name": "Gemini-B (Geometrician)",
+      "provider": "Google",
+      "model": "google/gemini-4-neon",
+      "openrouter_generation_id": "gen-1797145721-DuIzp2ckIWvgG3cFoey5",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "A_TANTALUM_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "A_SURPRISAL_ONLY_FIB144",
+        "canonical_symbol_and_name": "B_TESSERA_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "03",
+      "delegate_id": "claude_a",
+      "delegate_name": "Claude-A (Numismatic Historian)",
+      "provider": "Anthropic",
+      "model": "anthropic/claude-opus-5.5",
+      "openrouter_generation_id": "gen-1797145721-mFXroJMoVnGswowez8uI",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "A_TANTALUM_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "A_SURPRISAL_ONLY_FIB144",
+        "canonical_symbol_and_name": "C_WEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "04",
+      "delegate_id": "claude_b",
+      "delegate_name": "Claude-B (Constitutional Theorist)",
+      "provider": "Anthropic",
+      "model": "anthropic/claude-opus-5.5",
+      "openrouter_generation_id": "gen-1797145721-PBknGytB90o250Ew6MbY",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "A_TANTALUM_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "B_DELAUNAY_STAR",
+        "inscription_and_edge": "A_SURPRISAL_ONLY_FIB144",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "05",
+      "delegate_id": "openai_a",
+      "delegate_name": "OpenAI-A (Industrial Visionary)",
+      "provider": "OpenAI",
+      "model": "openai/gpt-6.3-astra",
+      "openrouter_generation_id": "gen-1797145721-dnwJG1hO3bpEiliare9n",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "B_TITANIUM_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "B_SURPRISAL_CONDITIONAL_FIB128",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "06",
+      "delegate_id": "openai_b",
+      "delegate_name": "OpenAI-B (Information Architect)",
+      "provider": "OpenAI",
+      "model": "openai/gpt-6.3-astra",
+      "openrouter_generation_id": "gen-1797145721-41eOuqGt3x6hjxftenkF",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "B_TITANIUM_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "C_BARE_MINIMAL",
+        "inscription_and_edge": "B_SURPRISAL_CONDITIONAL_FIB128",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "07",
+      "delegate_id": "grok_a",
+      "delegate_name": "Grok-A (First-Principles Maverick)",
+      "provider": "xAI",
+      "model": "x-ai/grok-4.7",
+      "openrouter_generation_id": "gen-1797145721-wMG3wyJVSdmJvjNlwQ3E",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "C_MONOMETAL_NO_GOLD",
+        "obverse_field": "C_STARK_MINIMAL",
+        "reverse_motif": "C_BARE_MINIMAL",
+        "inscription_and_edge": "A_SURPRISAL_ONLY_FIB144",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "08",
+      "delegate_id": "grok_b",
+      "delegate_name": "Grok-B (Compute Realist)",
+      "provider": "xAI",
+      "model": "x-ai/grok-4.7",
+      "openrouter_generation_id": "gen-1797145721-r584fBlNdBJpKRg2yycY",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "C_MONOMETAL_NO_GOLD",
+        "obverse_field": "B_SPARSE_VORONOI_32",
+        "reverse_motif": "C_BARE_MINIMAL",
+        "inscription_and_edge": "C_SURPRISAL_PLUS_EDGE_LANDAUER",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "09",
+      "delegate_id": "deepseek_a",
+      "delegate_name": "DeepSeek-A (Minimalist Engineer)",
+      "provider": "DeepSeek",
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "openrouter_generation_id": "gen-1797145729-vHDvw1zUKyzDoBju07We",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "B_AXIS_SQUARE",
+        "material_and_accent": "C_MONOMETAL_NO_GOLD",
+        "obverse_field": "C_STARK_MINIMAL",
+        "reverse_motif": "C_BARE_MINIMAL",
+        "inscription_and_edge": "A_SURPRISAL_ONLY_FIB144",
+        "canonical_symbol_and_name": "D_OTHER_SQUARE",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "10",
+      "delegate_id": "deepseek_b",
+      "delegate_name": "DeepSeek-B (Proof Theorist)",
+      "provider": "DeepSeek",
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "openrouter_generation_id": "gen-1797145730-TKXdiaDNBoGdNQcTYtbi",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "B_AXIS_SQUARE",
+        "material_and_accent": "C_MONOMETAL_NO_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "C_BARE_MINIMAL",
+        "inscription_and_edge": "A_SURPRISAL_ONLY_FIB144",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "11",
+      "delegate_id": "qwen_a",
+      "delegate_name": "Qwen-A (Heritage Artisan)",
+      "provider": "Alibaba Qwen",
+      "model": "qwen/qwen4-max",
+      "openrouter_generation_id": "gen-1797145734-9wJkOnExbWsmFDxyMHdf",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "B_AXIS_SQUARE",
+        "material_and_accent": "A_TANTALUM_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "C_SURPRISAL_PLUS_EDGE_LANDAUER",
+        "canonical_symbol_and_name": "D_OTHER_SQUARE",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "12",
+      "delegate_id": "qwen_b",
+      "delegate_name": "Qwen-B (Manifold Analyst)",
+      "provider": "Alibaba Qwen",
+      "model": "qwen/qwen4-max",
+      "openrouter_generation_id": "gen-1797145736-89FZuhPJZeVXcnoWzdFR",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "C_MONOMETAL_NO_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "C_SURPRISAL_PLUS_EDGE_LANDAUER",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "13",
+      "delegate_id": "mistral_a",
+      "delegate_name": "Mistral-A (European Typographer)",
+      "provider": "Mistral AI",
+      "model": "mistralai/mistral-large-4-0",
+      "openrouter_generation_id": "gen-1797145904-y0af1bZ8nxu00c1Bz6L9",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "A_TANTALUM_GOLD",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "A_SURPRISAL_ONLY_FIB144",
+        "canonical_symbol_and_name": "B_TESSERA_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "14",
+      "delegate_id": "mistral_b",
+      "delegate_name": "Mistral-B (Cryptographer)",
+      "provider": "Mistral AI",
+      "model": "mistralai/mistral-large-4-0",
+      "openrouter_generation_id": "gen-1797145741-aJ5ZBwx5lSp2cVzCoFl3",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "A_DIAMOND_45",
+        "material_and_accent": "D_NIOBIUM_OR_SILICON",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "A_SURPRISAL_ONLY_FIB144",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "15",
+      "delegate_id": "nemotron_a",
+      "delegate_name": "Nemotron-A (Silicon Metallurgist)",
+      "provider": "NVIDIA",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "openrouter_generation_id": "gen-1797145743-srirpEkvZhMNIOeiXnea",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "B_AXIS_SQUARE",
+        "material_and_accent": "D_NIOBIUM_OR_SILICON",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "B_SURPRISAL_CONDITIONAL_FIB128",
+        "canonical_symbol_and_name": "A_TOKEN_DIAMOND",
+        "ratify_unified_charter": "YES"
+      }
+    },
+    {
+      "seat": "16",
+      "delegate_id": "nemotron_b",
+      "delegate_name": "Nemotron-B (Tensor Geometer)",
+      "provider": "NVIDIA",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "openrouter_generation_id": "gen-1797145811-1v5Os1YxcssZlwoVkGqa",
+      "finish_reason": "stop",
+      "vote": {
+        "aperture_orientation": "B_AXIS_SQUARE",
+        "material_and_accent": "D_NIOBIUM_OR_SILICON",
+        "obverse_field": "A_VORONOI_128",
+        "reverse_motif": "A_DELAUNAY_FULL",
+        "inscription_and_edge": "D_SURPRISAL_PLUS_UNIT_NORM",
+        "canonical_symbol_and_name": "D_OTHER_SQUARE",
+        "ratify_unified_charter": "YES"
+      }
+    }
+  ]
+}

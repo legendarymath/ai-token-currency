@@ -1,0 +1,49 @@
+{
+  "round": 4,
+  "seat": "11",
+  "delegate_id": "qwen_a",
+  "delegate_name": "Qwen-A (Heritage Artisan)",
+  "provider_group": "Alibaba Qwen",
+  "requested_model": "qwen/qwen4-max",
+  "returned_model": "qwen/qwen4-max",
+  "routed_provider": "Alibaba",
+  "openrouter_generation_id": "gen-1797145734-9wJkOnExbWsmFDxyMHdf",
+  "created_unix": 1797145734,
+  "requested_at_utc": "2026-12-13T07:08:54.110031+00:00",
+  "received_at_utc": "2026-12-13T07:09:03.351256+00:00",
+  "latency_sec": 9.241,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a69323e74ab69770-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 07:08:57 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "cff45e9940c516e388720409b10643e666cd39a8527290534d392f7287cee814",
+  "raw_response_sha256": "f2350f7cfae2be5efb0f5164a0984782371c2002bcb548720329483d44205265",
+  "raw_response_file": "proof/raw_responses/round_04/11_qwen_a.json",
+  "usage": {
+    "prompt_tokens": 10685,
+    "completion_tokens": 590,
+    "total_tokens": 11275,
+    "cost": 0.017748375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.017748375,
+      "upstream_inference_prompt_cost": 0.015226125,
+      "upstream_inference_completions_cost": 0.00252225
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 264,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

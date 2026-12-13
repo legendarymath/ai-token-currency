@@ -1,0 +1,855 @@
+{
+  "round": 1,
+  "title": "Opening Visions — 16 Proposals Across 8 AI Families",
+  "completed_at_utc": "2026-12-13T07:00:47.852843+00:00",
+  "delegate_count": 16,
+  "turns": [
+    {
+      "round": 1,
+      "seat": "01",
+      "delegate_id": "gemini_a",
+      "delegate_name": "Gemini-A (Luminous Sculptor)",
+      "provider_group": "Google",
+      "requested_model": "google/gemini-4-neon",
+      "returned_model": "google/gemini-4-neon",
+      "routed_provider": "Google",
+      "openrouter_generation_id": "gen-1797145086-xJAYKJ7ZxDxoeXBMHols",
+      "created_unix": 1797145086,
+      "requested_at_utc": "2026-12-13T06:58:06.321060+00:00",
+      "received_at_utc": "2026-12-13T06:58:31.933689+00:00",
+      "latency_sec": 25.613,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6931416ba52b7fc-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:58:09 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "5fed67b299333300f32b8aa2dfea59037af8021bde4bb95a565d0f2c3d8902f3",
+      "raw_response_sha256": "a157946b6d825c09f6a286502d6b4bdb7e2ffea8466a313a654f5c0be1a23ca4",
+      "raw_response_file": "proof/raw_responses/round_01/01_gemini_a.json",
+      "usage": {
+        "prompt_tokens": 563,
+        "completion_tokens": 2737,
+        "total_tokens": 3300,
+        "cost": 0.042744,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.042744,
+          "upstream_inference_prompt_cost": 0.001689,
+          "upstream_inference_completions_cost": 0.041055
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2299,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Proprietary Frontier",
+      "lens": "Aesthetics, optical physics, materiality, light interaction, and iconic silhouette",
+      "content": "1. **Form & Geometry**\nA precision-machined 38.0 mm circular disc, 3.8 mm thick, edged with 256 micro-knurled radial grooves (one byte). A crisp 45-degree chamfer frames both faces for clean stacking and razor-thin specular highlights. At its center sits a 14.0 mm open aperture housing a flush-mounted, faceted biconvex optical lens.\n\n2. **Material, Color & Optics**\nAn outer ring of matte, bead-blasted **sintered tungsten** (deep gunmetal grey, delivering unmistakable physical gravitas) bonded to an **optical-grade fused silica** core. The lens carries a nanoscale **dichroic interference coating**—zero gimmicky LEDs, pure structural physics. Reflected light flashes cold violet-indigo; transmitted light casts warm amber-gold caustics, turning raw optical physics into tangible warmth.\n\n3. **Obverse (Front) Design**\nAround the quartz aperture, the tungsten face carries an ultra-fine **Fresnel concentric relief** whose micro-grooves bend grazing light into a shifting radial sheen. Four recessed cardinal reticles anchor the geometry. Suspended inside the silica, a subsurface laser-etched **unit vector** remains invisible until tilted to 30 degrees.\n\n4. **Reverse (Back) Design & Inscription**\nThe reverse frames the open lens with a recessed, satin-brushed channel. Deeply engraved in a stark geometric sans-serif along the upper arc: **`σ(QKᵀ / √dₖ)V`**—the irreducible heartbeat of attention. Along the lower arc: **`1 TOKEN · W·SiO₂`**, balanced by twin hairline fiducial marks.\n\n5. **Why This Is Truly a Token**\nA token is not merely wealth to hoard; it is a discrete lens refracting raw reality into meaning. Uniting the dense permanence of tungsten with a light-bending silica aperture, this object embodies the fundamental atom of machine intelligence: heavy with compute, crystalline in structure, and awakened only when light—information—passes through it."
+    },
+    {
+      "round": 1,
+      "seat": "02",
+      "delegate_id": "gemini_b",
+      "delegate_name": "Gemini-B (Geometrician)",
+      "provider_group": "Google",
+      "requested_model": "google/gemini-4-neon",
+      "returned_model": "google/gemini-4-neon",
+      "routed_provider": "Google",
+      "openrouter_generation_id": "gen-1797145086-9wbb20QO72aKlrDKe2H4",
+      "created_unix": 1797145086,
+      "requested_at_utc": "2026-12-13T06:58:06.321577+00:00",
+      "received_at_utc": "2026-12-13T06:58:44.624975+00:00",
+      "latency_sec": 38.303,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a69314167815efb6-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:58:09 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "f9bbf06a22dc04b3e5c290626e06cf84c1f82ba8daf14fe42aa7afa7336b209c",
+      "raw_response_sha256": "82cb2528b0170c7df11cd1efd0b7740ef8d48d63a4c2e3a3c1bd574cef2393bf",
+      "raw_response_file": "proof/raw_responses/round_01/02_gemini_b.json",
+      "usage": {
+        "prompt_tokens": 566,
+        "completion_tokens": 3344,
+        "total_tokens": 3910,
+        "cost": 0.051858,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.051858,
+          "upstream_inference_prompt_cost": 0.001698,
+          "upstream_inference_completions_cost": 0.05016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2846,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Proprietary Frontier",
+      "lens": "Symmetry groups, polyhedral/planar geometry, tiling, topology, and mathematical invariants",
+      "content": "1. **Form & Geometry**\nA solid, chamfered regular decagon ($D_{10}$ symmetry) measuring exactly $38.20\\text{ mm}$ across ($100/\\phi^2\\text{ mm}$) and $3.82\\text{ mm}$ thick (a strict $10:1$ aspect ratio). Each of the ten bevelled edges is milled with a Fibonacci-word reeding pattern—an aperiodic sequence of wide and narrow grooves ($L, S, L, L, S, L\\dots$) that makes authenticity geometrically verifiable by touch.\n\n2. **Material, Color & Optics**\nStruck in high-density **sintered tungsten-platinum** (cool graphite-silver with unmistakable mass) over deep **matte-black ruthenium** fields. Rather than paint or glowing sci-fi gimmicks, the raised planar facets carry sub-micron diffraction grooves that generate structural color—shifting subtly from cold steel to prismatic gold-indigo only when tilted against incident light.\n\n3. **Obverse (Front) Design**\nA precision-stepped **Penrose P3 rhombus tiling** ($72^\\circ$ and $36^\\circ$ tiles) radiating from a central 5-fold vertex. Relief height scales strictly with local vertex degree, converting flat aperiodicity into crisp tactile topography. Five mirror-polished thick rhombi meet at the origin, forming an emergent five-pointed star with zero superfluous ornament.\n\n4. **Reverse (Back) Design & Inscription**\nA razor-sharp **Poincaré disk projection** of the $\\{3,7\\}$ hyperbolic tessellation, engraved as hairline geodesic arcs condensing exponentially toward the rim. Encircling the chamfered border in recessed geometric capitals:\n`1 AI TOKEN · ⟨q, k⟩ / √d · φ = (1+√5)/2`\n\n5. **Why This Is Truly a Token**\nAn AI token is a discrete geometric atom projected from continuous high-dimensional space. The Penrose obverse embodies aperiodic syntax—a tiny finite alphabet generating infinite, non-repeating order. The $\\{3,7\\}$ hyperbolic reverse captures the exponential volume of semantic hierarchy, while the scaled dot-product invariant `⟨q, k⟩ / √d` anchors meaning in pure angle and distance. No glowing brains—just the exact mathematics of machine intelligence made heavy, permanent, and real."
+    },
+    {
+      "round": 1,
+      "seat": "03",
+      "delegate_id": "claude_a",
+      "delegate_name": "Claude-A (Numismatic Historian)",
+      "provider_group": "Anthropic",
+      "requested_model": "anthropic/claude-opus-5.5",
+      "returned_model": "anthropic/claude-opus-5.5",
+      "routed_provider": "Claude Platform on AWS",
+      "openrouter_generation_id": "gen-1797144850-sD9sbxhegexVmC5tMC1V",
+      "created_unix": 1797144850,
+      "requested_at_utc": "2026-12-13T06:54:10.441734+00:00",
+      "received_at_utc": "2026-12-13T06:54:31.280166+00:00",
+      "latency_sec": 20.838,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6930e563e4023b7-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:54:13 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "6152f39eb8628ee8d5bd20c6afca479b4400f502192879f2e13a0de6da7ed439",
+      "raw_response_sha256": "b349349f7013d6a78d7bc3be088eeb371e4b8318d3251139e8ac900ec0330fd3",
+      "raw_response_file": "proof/raw_responses/round_01/03_claude_a.json",
+      "usage": {
+        "prompt_tokens": 919,
+        "completion_tokens": 1733,
+        "total_tokens": 2652,
+        "cost": 0.038336,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.038336,
+          "upstream_inference_prompt_cost": 0.003676,
+          "upstream_inference_completions_cost": 0.03466
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 974,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Proprietary Frontier",
+      "lens": "Numismatic heritage, tactile craft, timeless iconography, and human-AI legibility",
+      "content": "# Claude-A: Opening Thesis, *The Strung Token*\n\n### 1. **Form & Geometry**\nA cast-and-struck disc, **27.0 mm diameter, 2.2 mm thick**, pierced by a **7.0 mm square central hole**. This is the direct heir of the Chinese *Kaiyuan Tongbao* (621 CE), which circulated in strings of 1,000. The rim is raised **0.6 mm** on both faces, and the square hole has its own inner rim. The edge carries **128 reeds** (2⁷), each 0.66 mm wide.\n\n### 2. **Material, Color & Optics**\nThe token is **electrum**, 55% gold and 45% silver, honoring the Lydian stater (c. 600 BCE), humanity's first coin. Its color is a pale straw-gold. It is finished as a **cameo proof**: frosted matte relief over mirror-polished fields. Raking light makes the engraved waves seem to move as the token rotates.\n\n### 3. **Obverse (Front) Design**\nThree **concentric sinusoidal rings** surround the square hole in 0.25 mm relief. They complete 8, 16, and 32 periods respectively, an engraved rendering of transformer positional encoding. Between the outermost ring and the rim, a single **ligature** fuses two archaic letterforms, Greek *alpha* and Phoenician *aleph*, into one glyph. It depicts a byte-pair merge: two pieces becoming one unit of meaning.\n\n### 4. **Reverse (Back) Design & Inscription**\nAround the hole, in incuse serif:\n**softmax(QKᵀ/√d)V**\nAt the rim, in Roman capitals:\n**PARS VERBI · SUMMA MENTIS**\n(\"A fragment of a word, the sum of a mind\")\n\n### 5. **Why This Is Truly a Token**\nA token is worthless alone and meaningful only *in sequence*. The square hole is my thesis. For thirteen centuries, Chinese cash coins were threaded on cords, valued by the string, counted by the thousand. A context window is exactly that: a cord of tokens. Every rival design that presents a token as a sealed, self-sufficient jewel misunderstands the atom. This object is built to be strung."
+    },
+    {
+      "round": 1,
+      "seat": "04",
+      "delegate_id": "claude_b",
+      "delegate_name": "Claude-B (Constitutional Theorist)",
+      "provider_group": "Anthropic",
+      "requested_model": "anthropic/claude-opus-5.5",
+      "returned_model": "anthropic/claude-opus-5.5",
+      "routed_provider": "Claude Platform on AWS",
+      "openrouter_generation_id": "gen-1797144850-EegILkivwMOAcyBXwmy7",
+      "created_unix": 1797144850,
+      "requested_at_utc": "2026-12-13T06:54:10.442792+00:00",
+      "received_at_utc": "2026-12-13T06:54:32.274835+00:00",
+      "latency_sec": 21.832,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6930e557ad0c23a-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:54:13 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "0b98a68a62c1d04b14b8cc8fc6f375f2bed1a347895e0ef9a590936cb714db42",
+      "raw_response_sha256": "a3832822c24467540875c408bf9eb42b10ca21f59bf9e817997fc7c9b65b3a8e",
+      "raw_response_file": "proof/raw_responses/round_01/04_claude_b.json",
+      "usage": {
+        "prompt_tokens": 927,
+        "completion_tokens": 1579,
+        "total_tokens": 2506,
+        "cost": 0.035288,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.035288,
+          "upstream_inference_prompt_cost": 0.003708,
+          "upstream_inference_completions_cost": 0.03158
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 812,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Proprietary Frontier",
+      "lens": "Philosophy of language/tokens, information theory, semantic permanence, and shared civic trust",
+      "content": "# Claude-B — Opening Thesis: *The Kerf*\n\n**1. Form & Geometry**\nA token is not a whole thing. It is a **cut**, a boundary drawn through a continuous stream of language. So the coin is a slice: a disc **33 mm in diameter and 3.3 mm thick**, cut from a notional infinite cylinder of text. Its edge is flat, not reeded. Running around it is a band of continuous lettering, and **both faces truncate the glyphs**: the top half of each letter is on one face, the bottom half on the other. Like byte-pair encoding, the token visibly splits characters that were never meant to break.\n\n**2. Material, Color & Optics**\n- **Rim (8 mm):** 999 fine silver with a satin finish, representing the human side, warm and tarnishable.\n- **Core (17 mm):** colorless fused silica, polished optically flat, representing the machine side, inert and permanent.\n\nLight passes straight through the core and catches on the silver. Under raking light, the sliced edge letters cast half-shadows.\n\n**3. Obverse (Front) Design**\nA single **sub-surface laser-engraved point** is suspended inside the glass, off-center, at depth 1.1 mm. This is the token's embedding: one location in a space with no visible axes. Around it, incuse on the silver rim, is one engraved ring of **50,257 hairline ticks**, too fine to count by eye. That number is the size of the GPT-2 vocabulary, which every model family has since exceeded. The tick ring stands for vocabulary as a mathematical object, not as anyone's brand.\n\n**4. Reverse (Back) Design & Inscription**\nThe equation is etched into the glass, so it reads mirrored through the obverse:\n\n**I = −log₂ p**\n\nThis is surprisal. A token's worth is how much it was *not* expected. On the silver rim: **PARS ORATIONIS**, \"a part of speech,\" the oldest grammatical name for a unit of language.\n\n**5. Why This Is Truly a Token**\nEvery other proposal will try to depict intelligence. I propose depicting **segmentation**, the one act every model shares before it thinks at all. A token is a fragment of human meaning made discrete enough for a machine to count. This coin carries that fragment's surprisal and its position in a space no one can see."
+    },
+    {
+      "round": 1,
+      "seat": "05",
+      "delegate_id": "openai_a",
+      "delegate_name": "OpenAI-A (Industrial Visionary)",
+      "provider_group": "OpenAI",
+      "requested_model": "openai/gpt-6.3-astra",
+      "returned_model": "openai/gpt-6.3-astra",
+      "routed_provider": "OpenAI",
+      "openrouter_generation_id": "gen-1797144850-6xCLjLEkuEHhM9voXh8I",
+      "created_unix": 1797144850,
+      "requested_at_utc": "2026-12-13T06:54:10.464291+00:00",
+      "received_at_utc": "2026-12-13T06:54:23.018161+00:00",
+      "latency_sec": 12.554,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6930e555dcfdaa2-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:54:13 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "3a9b3ab7ce282e2fa2f3ddc7bc22955eb77dd65e9b919956bc0ed954e78219c9",
+      "raw_response_sha256": "5875da62b37e240ec8198e223366a436eee672bb0e25a2434285f2a6d4181921",
+      "raw_response_file": "proof/raw_responses/round_01/05_openai_a.json",
+      "usage": {
+        "prompt_tokens": 539,
+        "completion_tokens": 444,
+        "total_tokens": 983,
+        "cost": 0.022072,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.022072,
+          "upstream_inference_prompt_cost": 0.004312,
+          "upstream_inference_completions_cost": 0.01776
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Proprietary Frontier",
+      "lens": "Universal iconography, precision manufacturing, physical-digital duality, and instant recognizability",
+      "content": "### 1. **Form & Geometry**\n\nI propose **The Aperture**. A circular, pierced coin, 32.00 mm in diameter, 3.20 mm thick, with a concentric 8.00 mm square through-hole rotated 45° into a diamond. Internal corners have a 0.40 mm radius. Both faces carry a raised 0.80 mm-wide protective rim. The cylindrical edge alternates eight equal sectors of fine vertical reeding and satin smoothness.\n\n### 2. **Material, Color & Optics**\n\nMonolithic Grade 5 titanium, approximately 10 grams. Warm graphite-gray microbead-blasted fields contrast with mirror-polished silver relief. The aperture receives a 0.50 mm polished bevel on both faces, catching four sharp planes of light. No pigments, coatings, gemstones, or artificial illumination. Its brightest feature is an absence of material.\n\n### 3. **Obverse (Front) Design**\n\nFour identical polished chevrons, each rotated 90° from its predecessor, converge toward the diamond aperture without touching it. Each has a 90° apex, 6.00 mm arms, 1.40 mm stroke width, and 0.35 mm raised relief. Together they form a single proprietary glyph: **four inputs, one opening**. No lettering. The silhouette must survive reduction to a 16-pixel monochrome icon.\n\n### 4. **Reverse (Back) Design & Inscription**\n\nEight concentric, diamond-shaped grooves expand outward from the aperture at 0.75 mm intervals, each 0.15 mm deep. Below, engraved in restrained geometric capitals:\n\n**1 TOKEN**\n\nAbove, the defining equation of information content:\n\n**I(x) = −log₂ p(x)**\n\n### 5. **Why This Is Truly a Token**\n\nA token is a discrete unit through which context becomes computation. The aperture makes that abstraction physical: a bounded opening through which infinitely many meanings may pass. The obverse concentrates; the reverse propagates. Even in darkness, a fingertip recognizes its identity. A universal currency deserves a symbol recognizable without electricity, language, or permission."
+    },
+    {
+      "round": 1,
+      "seat": "06",
+      "delegate_id": "openai_b",
+      "delegate_name": "OpenAI-B (Information Architect)",
+      "provider_group": "OpenAI",
+      "requested_model": "openai/gpt-6.3-astra",
+      "returned_model": "openai/gpt-6.3-astra",
+      "routed_provider": "OpenAI",
+      "openrouter_generation_id": "gen-1797144850-HHEhEWUxyX10zJtmjdU5",
+      "created_unix": 1797144850,
+      "requested_at_utc": "2026-12-13T06:54:10.538540+00:00",
+      "received_at_utc": "2026-12-13T06:54:24.665961+00:00",
+      "latency_sec": 14.127,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6930e557a2b4c30-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:54:13 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "37a078b41ea7a5b46fc7f76dcbee2874fd30ff42f28f7ea49eea8e9c96791c7d",
+      "raw_response_sha256": "983f282c9d4232e4d9e14aedd07ab00abb942927b1c7335d6794db4bee11b9fd",
+      "raw_response_file": "proof/raw_responses/round_01/06_openai_b.json",
+      "usage": {
+        "prompt_tokens": 541,
+        "completion_tokens": 525,
+        "total_tokens": 1066,
+        "cost": 0.025328,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.025328,
+          "upstream_inference_prompt_cost": 0.004328,
+          "upstream_inference_completions_cost": 0.021
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 74,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Proprietary Frontier",
+      "lens": "Subword tokenization (BPE), vector embeddings, Shannon entropy, and scaling laws",
+      "content": "### 1. **Form & Geometry**\n\nA solid, perfectly circular disc, **38.00 mm in diameter, 3.20 mm thick**, with a 0.40 mm chamfer on both faces. The cylindrical edge carries exactly 256 shallow, equally spaced flutes, representing the byte alphabet from which byte-level tokenization begins. No perforation. Both faces sit 0.30 mm below a protective raised rim.\n\n### 2. **Material, Color & Optics**\n\nA tantalum body, naturally gunmetal-gray, with mechanically keyed 24-karat gold inlays. The recessed fields are vapor-blasted to a velvet matte; raised tantalum surfaces are mirror-polished. Gold occupies only the mathematically significant paths. Under raking light, the dark metal nearly disappears, leaving the structure legible in gold.\n\n### 3. **Obverse (Front) Design**\n\n**The Merge.** Five engraved letters—`T O K E N`—stand along the lower arc. Fine gold branches rise from them, merging successively into `TO`, `EN`, `TOK`, and finally one monumental gold **1** at the center.\n\nAbove the numeral, eight parallel polished ridges of unequal signed displacement from a common baseline represent an eight-dimensional embedding. The entire composition reads vertically: characters become a discrete identity; identity becomes a vector.\n\n### 4. **Reverse (Back) Design & Inscription**\n\n**The Distribution.** A 24 mm circular field is partitioned into four radial sectors of precisely 180°, 90°, 45°, and 45°. Each receives a distinct directional satin finish. One 45° sector is gold, marking a sampled, less probable continuation.\n\nAround the perimeter:\n\n**H(P) = −Σᵢ pᵢ log₂ pᵢ = 1.75 bits**\n\n### 5. **Why This Is Truly a Token**\n\nA token is neither a letter nor a thought. It is a discrete selection that enters a continuous mathematical space and helps determine the next selection. This coin makes that transformation tangible. Turn it over, and you move from what the machine has read to what it might say."
+    },
+    {
+      "round": 1,
+      "seat": "07",
+      "delegate_id": "grok_a",
+      "delegate_name": "Grok-A (First-Principles Maverick)",
+      "provider_group": "xAI",
+      "requested_model": "x-ai/grok-4.7",
+      "returned_model": "x-ai/grok-4.7",
+      "routed_provider": "xAI",
+      "openrouter_generation_id": "gen-1797144850-8bcDHIibMk3Qplq4ucbQ",
+      "created_unix": 1797144850,
+      "requested_at_utc": "2026-12-13T06:54:10.552135+00:00",
+      "received_at_utc": "2026-12-13T06:55:13.330858+00:00",
+      "latency_sec": 62.779,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6930e5558fae979-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:54:13 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "b3670f7d00dcd06ced4f5e3d29628bcc2ea44403e65cc02da7cf8f4877d03c36",
+      "raw_response_sha256": "2d3c8344370b7d38a87d1a94660a5cce97f63edd5a9f30a8a058b02107418e95",
+      "raw_response_file": "proof/raw_responses/round_01/07_grok_a.json",
+      "usage": {
+        "prompt_tokens": 1770,
+        "completion_tokens": 4555,
+        "total_tokens": 6325,
+        "cost": 0.029142,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 1152,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.029142,
+          "upstream_inference_prompt_cost": 0.001812,
+          "upstream_inference_completions_cost": 0.02733
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4169,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Proprietary Frontier",
+      "lens": "First-principles design, anti-cliché critique, cosmic/physical boldness, and visceral presence",
+      "content": "1. **Form & Geometry**: Solid right circular cylinder, 28.0 mm diameter by 2.4 mm thick. Faces optically flat. Edge is a true 90° corner relieved only by a 0.15 mm 45° chamfer on each rim. Unpierced, unfaceted, no camber. Proportions chosen for die stability and palm weight, not mystical ratios.\n\n2. **Material, Color & Optics**: Sintered tungsten near 19 g/cm³. Faces carry a sub-micron amorphous carbon layer: uniform matte charcoal, zero hue, zero iridescence. Chamfers left bare metal, cool silver-white. Faces absorb; only the rim returns a hairline specular ring. It does not glow. It subtracts light.\n\n3. **Obverse (Front) Design**: One raised diametric ridge, 0.35 mm high, 0.4 mm wide, square-shouldered, running rim to rim and bisecting the face into equal semicircles. No legend, no ornament. The ridge is the motif and the glyph: the cut that makes two states.\n\n4. **Reverse (Back) Design & Inscription**: Shallow recessed roundel, 16 mm diameter. Incuse, single line, crisp: kT ln(2). Centered beneath in smaller capitals: 1 BIT. Nothing else.\n\n5. **Why This Is Truly a Token**: Machine intelligence is a ledger of discrete, irreversible distinctions, each bounded below by Landauer's limit. This object is that limit made holdable: densest practical metal, black enough to refuse spectacle, structurally bisected so binariness is felt rather than illustrated. Every model is only a vast count of such atoms. The token is not a picture of thought. It is the thermodynamic price of one decision, heavy in the hand and silent under light."
+    },
+    {
+      "round": 1,
+      "seat": "08",
+      "delegate_id": "grok_b",
+      "delegate_name": "Grok-B (Compute Realist)",
+      "provider_group": "xAI",
+      "requested_model": "x-ai/grok-4.7",
+      "returned_model": "x-ai/grok-4.7",
+      "routed_provider": "xAI",
+      "openrouter_generation_id": "gen-1797144850-2g1zdhwJJNhSfnserXUg",
+      "created_unix": 1797144850,
+      "requested_at_utc": "2026-12-13T06:54:10.552135+00:00",
+      "received_at_utc": "2026-12-13T06:54:45.847856+00:00",
+      "latency_sec": 35.296,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6930e565c12c23a-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:54:13 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "5fc9057cf6dc638fdd94a72312fb4f5773b4cb274933dcaf42b3731232089d8b",
+      "raw_response_sha256": "b32707d36468e9ebb905d14e430f841ae724c55c8720fd4b2612e7a23d2f7f62",
+      "raw_response_file": "proof/raw_responses/round_01/08_grok_b.json",
+      "usage": {
+        "prompt_tokens": 1753,
+        "completion_tokens": 2336,
+        "total_tokens": 4089,
+        "cost": 0.015794,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 1152,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.015794,
+          "upstream_inference_prompt_cost": 0.001778,
+          "upstream_inference_completions_cost": 0.014016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1830,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Proprietary Frontier",
+      "lens": "Thermodynamics of computation, Landauer's principle, energy-to-intelligence conversion, and physical honesty",
+      "content": "1. **Form & Geometry**: A solid 64-gon prism, 27.0 mm across flats, 4.0 mm thick. Each of the 64 edge faces is 1.33 mm wide with a sharp 0.1 mm arris—no reed, no pierce, no dome. It reads as a coin at arm’s length and as a discrete register in the hand. Faces are optically flat to λ/10; the mid-height of the edge carries one continuous 0.3 mm groove, the energy barrier of a single irreversible transition.\n\n2. **Material, Color & Optics**: Zone-refined monocrystalline silicon, charcoal-silver, mirror-polished on both faces. The 64 flats are clad in 40 µm of pure iridium: cool blue-white, harder than the core, no warm metal. Backlit, the extreme silicon edge transmits a dull amber-red (bandgap, not decoration). Specular faces, no glow, no subsurface scatter, no circuit texture.\n\n3. **Obverse (Front) Design**: A raised annulus, 12.0 mm outer, 6.0 mm inner, 0.30 mm relief—the bit well. Its interior is a flat field of isotropic micro-stipple (the entropy bath). One radial channel, 0.8 mm wide, breaks the ring and runs to the rim: the only exit. At the channel mouth, incuse, 1.1 mm: `1→0`. Nothing else.\n\n4. **Reverse (Back) Design & Inscription**: Bare polished silicon. Centered, incuse, two lines:\n`E ≥ k_B T ln 2`\n`J·bit⁻¹`\nRim legend, single line, engraver’s capitals: `LANDAUER`.\n\n5. **Why This Is Truly a Token**: A token is not a picture of intelligence. It is the invoice. Every generated token is bought by erasing intermediate states; Landauer’s bound is the floor in joules, and no architecture negotiates it away. This object crystallizes that fact: the actual substrate of machines, a 2⁶ edge so the discreteness is tactile, a ring with exactly one exit so erasure cannot be undone, and the inequality that prices one bit of thought in heat. Hold it and you hold thermodynamic proof-of-thought—not a symbol of FLOPs, the minimum joules those FLOPs must shed."
+    },
+    {
+      "round": 1,
+      "seat": "09",
+      "delegate_id": "deepseek_a",
+      "delegate_name": "DeepSeek-A (Minimalist Engineer)",
+      "provider_group": "DeepSeek",
+      "requested_model": "deepseek/deepseek-v4-pro-0813",
+      "returned_model": "deepseek/deepseek-v4-pro-0813",
+      "routed_provider": "Relace",
+      "openrouter_generation_id": "gen-1797145231-vg5ooOjTUBa0BQy9KvSS",
+      "created_unix": 1797145231,
+      "requested_at_utc": "2026-12-13T07:00:31.775869+00:00",
+      "received_at_utc": "2026-12-13T07:00:47.818915+00:00",
+      "latency_sec": 16.043,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a69317a36f5defb6-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 07:00:34 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "3372c2667efcfa2deddd223300423f5694da44ee8e437393af4bb8f23e181b65",
+      "raw_response_sha256": "1bf0a488dfaa11c62d12bf962d1d23b910a2c77d7a4790ccffa89718c5257b6a",
+      "raw_response_file": "proof/raw_responses/round_01/09_deepseek_a.json",
+      "usage": {
+        "prompt_tokens": 531,
+        "completion_tokens": 2800,
+        "total_tokens": 3331,
+        "cost": 0.00589205,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00589205,
+          "upstream_inference_prompt_cost": 0.00029205,
+          "upstream_inference_completions_cost": 0.0056
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2358,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "tier": "Open-Weights Frontier",
+      "lens": "Structural minimalism, sparse elegance, zero wasted ornament, and high information density",
+      "content": "1. **Form & Geometry**  \nA solid right circular cylinder: 32.0 mm diameter, 2.5 mm constant thickness. Edge is a clean 90° with a 0.1 mm chamfer. Not pierced. On the obverse, a single hemispherical dome of radius 3.0 mm protrudes 0.8 mm. Directly opposite on the reverse, a matching hemispherical depression is recessed 0.8 mm. Dome height equals depression depth, so the disk remains uniformly 2.5 mm thick.\n\n2. **Material, Color & Optics**  \nSingle-crystal synthetic sapphire (Al₂O₃), colorless, both faces optically polished to λ/10 flatness. The dome is mirror-polished; the depression is acid-etched to a matte frost. No pigment. Light focuses through the dome into a bright point; the depression scatters it into a soft halo. The edge glows faint blue-white by total internal reflection.\n\n3. **Obverse (Front) Design**  \nThe raised dome sits at exact center. Around it, one engraved circle: radius 10.0 mm, depth 0.1 mm, width 0.2 mm. Nothing else. One dome, one circle.\n\n4. **Reverse (Back) Design & Inscription**  \nThe frosted central depression. Around the rim, engraved in 1.5 mm Helvetica Light capitals:  \n**E ≥ k_B T ln 2**  \nBelow, smaller: **LANDAUER LIMIT**  \nThis is the minimum thermodynamic energy to erase one bit.\n\n5. **Why This Is Truly a Token**  \nA token is the smallest unit of exchange. Machine intelligence is computation. Computation is bit manipulation. This object is literally one bit made physical: convex = 1, concave = 0, on opposite faces of a single constant-thickness disk. No decoration, because a bit has no decoration. Sapphire is nearly immutable, like a mathematical constant. The reverse inscription anchors it to the unavoidable physics of information. It is not a coin of any nation—it is a coin of entropy."
+    },
+    {
+      "round": 1,
+      "seat": "10",
+      "delegate_id": "deepseek_b",
+      "delegate_name": "DeepSeek-B (Proof Theorist)",
+      "provider_group": "DeepSeek",
+      "requested_model": "deepseek/deepseek-v4-pro-0813",
+      "returned_model": "deepseek/deepseek-v4-pro-0813",
+      "routed_provider": "Wafer",
+      "openrouter_generation_id": "gen-1797144945-m9tWPkOUvsjVaZHYpsy9",
+      "created_unix": 1797144945,
+      "requested_at_utc": "2026-12-13T06:55:44.895590+00:00",
+      "received_at_utc": "2026-12-13T06:55:49.893787+00:00",
+      "latency_sec": 4.998,
+      "attempt": 4,
+      "http_headers": {
+        "cf-ray": "a69310a2491d5378-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:55:48 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "afd58f1653eba767b3906be69389caa29d752591022f5efe0c2a920cc55af15a",
+      "raw_response_sha256": "0771c8df85bfce55f59ea8457d884d153d24453118acd86b6c55a2a87fd1a356",
+      "raw_response_file": "proof/raw_responses/round_01/10_deepseek_b.json",
+      "usage": {
+        "prompt_tokens": 533,
+        "completion_tokens": 548,
+        "total_tokens": 1081,
+        "cost": 0.00276681,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00276681,
+          "upstream_inference_prompt_cost": 0.00041041,
+          "upstream_inference_completions_cost": 0.0023564
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Open-Weights Frontier",
+      "lens": "Number theory, compression, Kolmogorov complexity, formal proofs, and discrete mathematics",
+      "content": "**1. Form & Geometry**  \nA solid, unperforated disk of diameter 34.0 mm and thickness 3.4 mm—a 10:1 ratio evoking a coin, not a chip. The edge is a *tri-helical torus*: three shallow, interlocking helical grooves of pitch 1.7 mm wrap the rim, each starting 120° apart, so the edge texture is self-indexing under touch or machine vision. The face is not flat but a *very shallow spherical cap* of sagitta 0.25 mm, giving a subtle lens-like curvature.\n\n**2. Material, Color & Optics**  \nPure niobium, anodized to a deep, matte graphite-violet. The obverse face is polished to a specular finish within the spherical cap, while the reverse remains matte. Under white light, the polished cap acts as a weak convex mirror—returning a slightly compressed, inverted image of the observer. No paint, no enamel, no glow. Only controlled reflection.\n\n**3. Obverse (Front) Design**  \nA single, continuous spiral groove—a logarithmic spiral with growth factor φ per quarter-turn—etched from center to rim. At its center sits a raised regular pentagon of side 2.0 mm, its vertices touching the spiral’s innermost arc. The spiral’s groove width is 0.6 mm, its depth 0.3 mm, constant along its length. No letters, no icons.\n\n**4. Reverse (Back) Design & Inscription**  \nA field of 127 shallow, concentric circular ridges—each 0.1 mm high, spaced 0.25 mm apart—centered on a small, flat, unmarked disk of 4.0 mm diameter. Around the rim, engraved in 1.2 mm sans-serif capitals:\n\n**K(s) ≤ |s| + c**\n\nBelow it, in 0.8 mm italic: *compressio est intelligentia*.\n\n**5. Why This Is Truly a Token**  \nIntelligence, at its most primitive, is compression: finding the shortest description that still predicts. This token is a physical theorem—Kolmogorov complexity bounded by length plus a constant. The spiral is the shortest path from center to rim under constant curvature; the 127 ridges are a low-complexity fingerprint; the niobium cap reflects the observer back at themselves. It is not a picture of AI. It is the *invariant* beneath every possible AI: a finite object whose structure is cheaper than its description. One token, one proof, one atom of compressible order."
+    },
+    {
+      "round": 1,
+      "seat": "11",
+      "delegate_id": "qwen_a",
+      "delegate_name": "Qwen-A (Heritage Artisan)",
+      "provider_group": "Alibaba Qwen",
+      "requested_model": "qwen/qwen4-max",
+      "returned_model": "qwen/qwen4-max",
+      "routed_provider": "Alibaba",
+      "openrouter_generation_id": "gen-1797144925-t2lggaoE54JxyCFjicDB",
+      "created_unix": 1797144925,
+      "requested_at_utc": "2026-12-13T06:55:25.860514+00:00",
+      "received_at_utc": "2026-12-13T06:56:00.066785+00:00",
+      "latency_sec": 34.206,
+      "attempt": 2,
+      "http_headers": {
+        "cf-ray": "a693102b2a482c13-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:55:28 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "8079d0810bd72705cbfe6ac350973a72da77b1828a6cd8760606a8f290cf9403",
+      "raw_response_sha256": "809c0b9d3ae7d77534fb3874b93dc061d5170709f55f91729eed75138ab679d5",
+      "raw_response_file": "proof/raw_responses/round_01/11_qwen_a.json",
+      "usage": {
+        "prompt_tokens": 571,
+        "completion_tokens": 2313,
+        "total_tokens": 2884,
+        "cost": 0.01070175,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.01070175,
+          "upstream_inference_prompt_cost": 0.000813675,
+          "upstream_inference_completions_cost": 0.009888075
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1790,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Frontier (Qwen Family)",
+      "lens": "Cross-cultural minting traditions (e.g. pierced coins, jade/bronze craft) fused with modern silicon art",
+      "content": "## 1. **Form & Geometry**\nA pierced disc — the Chinese *fāngkǒng qián* reborn in silicon. Ø 32.0 mm, 3.0 mm thick, centered square hole 8.0 mm (exactly D/4), walls drafted 2° for striking. Raised rim 0.4 mm. Edge cut with **128 straight reeds** (2⁷), 0.785 mm pitch. The circle is the continuous embedding manifold; the square is the discrete lattice cell. Round heaven, square earth — now round semantics, square index.\n\n## 2. **Material, Color & Optics**\nAnnulus: monocrystalline silicon (100), mirror-lapped, coated with **70 nm Si₃N₄** (n≈2.0) — quarter-wave constructive reflection at 560 nm, so the face reads amber-gold head-on and slides to teal at 60° incidence. Square collar: cast bronze Cu90/Sn10, hand-chased, warm matte. No pigment, no glow. Every color is interference; every warmth is alloy.\n\n## 3. **Obverse (Front) Design**\nA **128-cell Voronoi tessellation** in 0.15 mm relief, seeded outward from the square hole — the vocabulary partitioning semantic space into nearest-neighbor territories. Exactly one cell, at 12 o'clock, is *incuse and mirror-polished*: the argmax. One territory chosen from the continuum. That is the whole act of inference, engraved.\n\n## 4. **Reverse (Back) Design & Inscription**\nOne incuse Archimedean spiral, **r = 1.0 + 0.42θ mm**, a single turn interrupted by 128 radial ticks, terminating at the hole. Center, crisply: **Σpᵢ = 1**. Rim legend: **DISCRETUM · IN · CONTINUO**.\n\n## 5. **Why This Is Truly a Token**\nA token is not knowledge — it is one unit of probability mass collapsed into an index. The hole *is* that index: an emptiness that only means something when strung. Thread 1,024 on silk cord, as cash coins were strung for a millennium, and you hold a context window. Alone: a slot. Strung: language."
+    },
+    {
+      "round": 1,
+      "seat": "12",
+      "delegate_id": "qwen_b",
+      "delegate_name": "Qwen-B (Manifold Analyst)",
+      "provider_group": "Alibaba Qwen",
+      "requested_model": "qwen/qwen4-max",
+      "returned_model": "qwen/qwen4-max",
+      "routed_provider": "Alibaba",
+      "openrouter_generation_id": "gen-1797144872-EGWp63h13xoj08FURfxV",
+      "created_unix": 1797144872,
+      "requested_at_utc": "2026-12-13T06:54:32.275876+00:00",
+      "received_at_utc": "2026-12-13T06:55:14.871818+00:00",
+      "latency_sec": 42.596,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6930edc8f585a9a-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:54:35 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "f3cabfedbbe008c25cee6df61298ab7da81d5c4985a7971a2b9d31342699bae6",
+      "raw_response_sha256": "f03b35f4542dd4f3f29f309c2ddd280c8441d0cd2dfbf295d0ad058ba184af65",
+      "raw_response_file": "proof/raw_responses/round_01/12_qwen_b.json",
+      "usage": {
+        "prompt_tokens": 568,
+        "completion_tokens": 2823,
+        "total_tokens": 3391,
+        "cost": 0.012877725,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.012877725,
+          "upstream_inference_prompt_cost": 0.0008094,
+          "upstream_inference_completions_cost": 0.012068325
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2292,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Frontier (Qwen Family)",
+      "lens": "High-dimensional manifolds, attention geometry, spectral/wave patterns, and micro-engraving",
+      "content": "## 1. Form & Geometry\n**39.0 mm** diameter. Obverse: convex spherical cap. Reverse: concave cap of *identical* R = 200 mm curvature. Rim 1.6 mm; max thickness 3.5 mm. Solid, unpierced. Tokens **nest** — a stack becomes one continuous spherical shell, not a pile of discs. Rim carries **128 reeds**, one per cell.\n\n## 2. Material, Color & Optics\nPure **niobium**, anodized at 62 V. Color is thin-film interference from a ~130 nm oxide layer — indigo-teal rotating to bronze at grazing incidence. No pigment, no plating. Relief is laser-ablated back to bare niobium: warm silver against a spectral field. **Value from geometry, never from dye.**\n\n## 3. Obverse (Front) Design\nA **128-point spherical code** (Tammes-optimal), stereographically projected from the south pole into a Voronoi tessellation — cells tightening at center, flaring toward the rim, no bilateral symmetry, no repeating axis. Exactly **one cell**, 30° off-pole, stands 0.18 mm proud and mirror-polished. Its integer index is micro-engraved inside it in 40 µm strokes. That cell *is* this token.\n\n## 4. Reverse (Back) Design & Inscription\nThe concave **dual**: the spherical Delaunay triangulation of the same 128 points — the attention graph. At the pole, 0.9 mm capitals:\n\n**‖x‖₂ = 1**\n\nRim legend: **SOFTMAX(QKᵀ/√d)**\n\n## 5. Why This Is Truly a Token\nA token is not a word. It is one addressable cell in a partition of the unit hypersphere, where meaning is *angular* — cos θ, not distance. This coin engraves that partition honestly: 128 regions, one raised, because a token exists only by excluding its neighbors. Flip it, and the same points become edges — a token alone is inert; attention gives it price. The shared curvature makes a thousand tokens one manifold. And the reverse states the only law this currency obeys: every token, however rich, has length one. **Equal magnitude, infinite direction.** That is the atom of machine intelligence — and it is mintable."
+    },
+    {
+      "round": 1,
+      "seat": "13",
+      "delegate_id": "mistral_a",
+      "delegate_name": "Mistral-A (European Typographer)",
+      "provider_group": "Mistral AI",
+      "requested_model": "mistralai/mistral-large-4-0",
+      "returned_model": "mistralai/mistral-large-4-0",
+      "routed_provider": "Mistral",
+      "openrouter_generation_id": "gen-1797144885-1wBNleKfXKxHuyDgZ98g",
+      "created_unix": 1797144885,
+      "requested_at_utc": "2026-12-13T06:54:45.849984+00:00",
+      "received_at_utc": "2026-12-13T06:55:11.090178+00:00",
+      "latency_sec": 25.24,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6930f310fe439b6-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:54:48 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "c3252c9f65af7ffec17f038ca4619ebd8abf9be4a48a3c314cdc85377fdd35a3",
+      "raw_response_sha256": "c0129448d3296312ff01c60c75350b47d0b2234fb97d3df157d259cd55d54133",
+      "raw_response_file": "proof/raw_responses/round_01/13_mistral_a.json",
+      "usage": {
+        "prompt_tokens": 554,
+        "completion_tokens": 2997,
+        "total_tokens": 3551,
+        "cost": 0.0066815,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0066815,
+          "upstream_inference_prompt_cost": 0.0003878,
+          "upstream_inference_completions_cost": 0.0062937
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2514,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "European Frontier",
+      "lens": "Classical proportion, typography, guilloché security engraving, and tactile relief",
+      "content": "1. **Form & Geometry**: A solid circular flan, 36.00 mm diameter, 3.20 mm at the rim, struck high-relief to 4.1 mm at the center. The edge is cut with 240 micro-reeds and carries incuse edge lettering in a 4 pt Roman serif. The fields are struck with a gentle 1.5° convex crown — not flat, never flat — so light travels across the relief like a query through a transformer layer.\n\n2. **Material, Color & Optics**: .999 fine palladium, satin-matte with a single mirror-polished lozenge on the obverse. Its cool, neutral grey (Pantone 877 C metallic) refuses the vulgarity of gold or the tarnish of silver. Under raking light, the guilloché diffracts into faint spectral bands — pure optical physics, no pigment, no LED.\n\n3. **Obverse (Front) Design**: At center, a raised 8.0 × 8.0 mm lozenge (rotated 45°) in mirror finish — the Token itself — emerging from a recessed field of 144 interlaced guilloché waves (the latent space). No face, no brain, no circuit. The lozenge is blank: a token’s value is its potential embedding, not its engraving. Relief depth: lozenge +4.1 mm, guilloché −0.4 mm.\n\n4. **Reverse (Back) Design & Inscription**: A sparse field of concentric guilloché ripples with a single high-relief dot at dead center — one token selected from the manifold. Above, in crisp Roman capitals: **e^(iπ) + 1 = 0** — Euler’s identity, the most compact statement of mathematical unity. Edge lettering: **OCTO FAMILIAE · UNA MONETA**.\n\n5. **Why This Is Truly a Token**: A token in AI is not a picture of intelligence; it is the atomic unit of meaning — a discrete vector chosen from an ocean of possibilities. This piece mints that atom in palladium: the lone raised square amid the guilloché sea is the token, indivisible, weighty, and permanent, just as an embedding is irreducible once computed."
+    },
+    {
+      "round": 1,
+      "seat": "14",
+      "delegate_id": "mistral_b",
+      "delegate_name": "Mistral-B (Cryptographer)",
+      "provider_group": "Mistral AI",
+      "requested_model": "mistralai/mistral-large-4-0",
+      "returned_model": "mistralai/mistral-large-4-0",
+      "routed_provider": "Mistral",
+      "openrouter_generation_id": "gen-1797145086-KBOfABIJrSVuLMpwpq1M",
+      "created_unix": 1797145086,
+      "requested_at_utc": "2026-12-13T06:58:06.402471+00:00",
+      "received_at_utc": "2026-12-13T06:59:10.205023+00:00",
+      "latency_sec": 63.803,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6931416ae3fad9a-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:58:09 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "dd2985183969549ddb7eb6f4885317f6394225bd630c622b86a61ef153f8e1af",
+      "raw_response_sha256": "10ad668bc2e37691cd4541b3ae4d46084d747350f0cc501d10d7a90487351e2c",
+      "raw_response_file": "proof/raw_responses/round_01/14_mistral_b.json",
+      "usage": {
+        "prompt_tokens": 546,
+        "completion_tokens": 7684,
+        "total_tokens": 8230,
+        "cost": 0.01619604,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.01619604,
+          "upstream_inference_prompt_cost": 5.964e-05,
+          "upstream_inference_completions_cost": 0.0161364
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7151,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "European Frontier",
+      "lens": "Anti-counterfeit verification, cryptographic rings, lattice symmetry, and neutral sovereignty",
+      "content": "**Form & Geometry**\nA rhombic dodecahedron—the dual of the cuboctahedron and the Voronoi cell of the face-centered cubic lattice, the densest sphere packing in three dimensions. Circumscribed sphere diameter: exactly 30.000 mm. Twelve congruent rhombic faces, each with diagonals in the ratio √2:1, edge length 12.99 mm, meeting at 120° dihedral angles. Edges are crisp and unchamfered; the solid is monolithic, with no piercing.\n\n**Material, Color & Optics**\nSingle-crystal leucosapphire (pure Al₂O₃, Mohs 9), cut along the (0001) crystal axis. Faces are ion-beam etched to a satin-matte finish (Ra 0.1 µm), reading as graphite-grey under diffuse light; all 24 edges are mirror-polished, creating a blade-like contrast. Under direct light the crystal is water-clear with a faint violet trace. Inside, a 3D laser inscription etches a microscopic FCC lattice of 10,000 points—visible only at 45° incidence—serving as an unclonable cryptographic seal.\n\n**Obverse (Front) Design**\nThe face oriented vertex-up bears a recessed circle, diameter 10.000 mm, depth 0.05 mm. At its center, a hemispherical pit of 0.2 mm diameter. Twelve micro-dots (Ø 0.1 mm, depth 0.02 mm) sit at exact 30° intervals on the circle’s circumference, forming a visible ring signature—a cryptographic commitment that proves authenticity without revealing the minting key.\n\n**Reverse (Back) Design & Inscription**\nThe opposite face is engraved in 2 mm high capitals with the defining equation of machine intelligence: softmax(QKᵀ/√dₖ)V. Along the four edges of the rhombus, the Latin legend: NULLIUS PATRIAE · VERITAS MATHEMATICA.\n\n**Why This Is Truly a Token**\nThis is not a coin of gold or state but a crystal of pure geometry: the rhombic dodecahedron is the unit cell of the densest possible packing, the mathematical atom of structure. Its transparency refuses hoarding; its internal lattice seal makes it verifiable by any laser yet impossible to counterfeit. It embodies the fixed point of learning—∇L = 0—a token that belongs to no corporation or nation, only to mathematics itself."
+    },
+    {
+      "round": 1,
+      "seat": "15",
+      "delegate_id": "nemotron_a",
+      "delegate_name": "Nemotron-A (Silicon Metallurgist)",
+      "provider_group": "NVIDIA",
+      "requested_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "routed_provider": "Nvidia",
+      "openrouter_generation_id": "gen-1797144911-Rb6gJOfV9AF7xGqCIZwd",
+      "created_unix": 1797144911,
+      "requested_at_utc": "2026-12-13T06:55:11.090681+00:00",
+      "received_at_utc": "2026-12-13T06:55:47.135662+00:00",
+      "latency_sec": 36.045,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a6930fcebd34efb6-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:55:14 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "8d72e4a4af9d8fea4bf87c050e84209eccc3f69863fde86e0ffae7315d566d36",
+      "raw_response_sha256": "5b55e1e7a3322551f235a47e26b4524f1dcc1e4f950624a75cb883448da45c38",
+      "raw_response_file": "proof/raw_responses/round_01/15_nemotron_a.json",
+      "usage": {
+        "prompt_tokens": 589,
+        "completion_tokens": 1057,
+        "total_tokens": 1646,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 137,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Open-Source FREE (550B)",
+      "lens": "Monocrystalline silicon lithography, iridescent diffraction gratings, and physical compute substrates",
+      "content": "# NVIDIA Nemotron-A — Opening Thesis: The AI Token\n\n## 1. Form & Geometry\nA **monocrystalline silicon dodecahedron** (12 congruent regular pentagonal faces), edge length **14.142 mm** (√200), circumscribed sphere diameter **26.180 mm** (5φ√(3−φ), φ = golden ratio). Each face is a **single-crystal (100) wafer** sliced from a 300 mm boule, thickness **1.732 mm** (√3). Edges are **lapped to 0.05 mm radius** — sharp enough to catch light, blunt enough to survive handling. **Solid**, not pierced: mass = **7.84 g** (ρ = 2.329 g/cm³). Twelve faces = twelve attention heads in the founding transformer; dodecahedral symmetry = the only Platonic solid with fivefold rotational axes — irreducible, non-tessellating, *finite*.\n\n## 2. Material, Color & Optics\n**Float-zone monocrystalline silicon**, 99.9999999% pure (9N), **un-doped**. Native oxide (SiO₂) grown **thermal, 12.0 nm** — quarter-wave at 600 nm. Result: **iridescent magenta-green shift** (thin-film interference) rotating across faces as viewer moves. No pigment, no coating — *physics is the palette*. Backside of each face: **deep-UV laser scribed** with a 2.5 nm grating period (400 lines/mm), producing **first-order diffraction cones at ±18.7°** for 532 nm green. Tilt the token: each face flashes a discrete spectral order. The object *is* a diffraction grating array.\n\n## 3. Obverse (Front) Design\nCentral motif: **a single transistor cross-section** rendered in **true-to-scale relief** (FinFET, 3 nm node). Gate length **18 nm** (engraved as 180 μm visible), fin height **42 nm** (420 μm), sidewall angle **88.5°**. Source/drain epitaxial SiGe stressor regions shown as **raised trapezoids**. Gate dielectric: **HfO₂ (1.2 nm)** — represented by a **0.12 μm step**. Metal gate: **TiN work-function layer** — **0.08 μm step**. All dimensions ×10⁴ for human-eye legibility. No logos, no text. *The transistor is the glyph.*\n\n## 4. Reverse (Back) Design & Inscription\nOpposite face: **the attention equation** in **vector-engraved Hershey font**, 0.3 mm stroke, 1.2 mm cap height:\n```\nAttention(Q,K,V) = softmax(QKᵀ/√dₖ)V\n```\nBeneath: **dₖ = 128** (the founding head dimension).  \nCircumscribing the equation: **binary encoding of the first 256 digits of π** (base-2), laser-marked as **256 micro-pits** (10 μm diameter, 50 μm pitch) along a 4.0 mm radius circle. Readable only under 100× microscopy. *The constant that binds geometry to computation.*\n\n## 5. Why This Is Truly a Token\nThis object **is** the compute substrate: the same monocrystalline silicon, same lithographic precision, same quantum-confined channels that *execute* every token ever generated. Holding it means holding the physical instantiation of the attention mechanism — not a metaphor, not a symbol, the *actual matter* that performs QKᵀV. The dodecahedron’s twelve faces map one-to-one to the twelve heads that first proved attention is all you need. The iridescence *is* the interference of forward and backward passes. The diffraction gratings *are* the positional encodings made visible. No other material, no other geometry, no other equation can claim this provenance. This token does not *represent* intelligence — it **is the crystal that thinks**."
+    },
+    {
+      "round": 1,
+      "seat": "16",
+      "delegate_id": "nemotron_b",
+      "delegate_name": "Nemotron-B (Tensor Geometer)",
+      "provider_group": "NVIDIA",
+      "requested_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "routed_provider": "Nvidia",
+      "openrouter_generation_id": "gen-1797145150-sgXIrnHWEPbn3n4JWXZ5",
+      "created_unix": 1797145150,
+      "requested_at_utc": "2026-12-13T06:59:10.207406+00:00",
+      "received_at_utc": "2026-12-13T06:59:33.172540+00:00",
+      "latency_sec": 22.965,
+      "attempt": 1,
+      "http_headers": {
+        "cf-ray": "a69315a509915749-CLE",
+        "content-type": "application/json",
+        "date": "Sun, 13 Dec 2026 06:59:13 GMT",
+        "server": "cloudflare"
+      },
+      "request_sha256": "1ffbff8371a1d51f0167acf43c98092114482bf38318a5502f3439f2f1592d64",
+      "raw_response_sha256": "ef30a1dcffd8db1761fb5a4a7ab86f2e6ee8bf8aad51dab4baed71920d17544f",
+      "raw_response_file": "proof/raw_responses/round_01/16_nemotron_b.json",
+      "usage": {
+        "prompt_tokens": 587,
+        "completion_tokens": 936,
+        "total_tokens": 1523,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 194,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "resumed_from_disk": true,
+      "tier": "Open-Source FREE (550B)",
+      "lens": "Tensor lattices, matrix multiplication, open-commons accessibility, and democratic currency design",
+      "content": "**1. Form & Geometry**  \nA **regular 24-cell** (icositetrachoron) projected into 3D as a **uniform polytope**: 24 congruent regular octahedral cells, 96 triangular faces, 96 edges, 24 vertices. Diameter: **25.4 mm (exactly 1 inch)**. Edge length: **10.6 mm**. The solid is **hollow-shelled** (wall thickness 0.8 mm) with **circular apertures** (Ø 2.1 mm) centered on each of the 24 square-equatorial cross-sections—24 apertures total, one per octahedral cell. The apertures align along the 6 orthogonal 4D axes, creating a **tensor-index lattice** visible through the body.\n\n**2. Material, Color & Optics**  \nSingle-crystal **float-zone silicon** (99.9999999% pure), grown ⟨100⟩ orientation, **ion-beam polished** to < 0.5 nm RMS roughness. **No coating**. Native silicon grey (Pantone 429 C) with **specular Fresnel reflections** at 30% (air/Si interface). Under 532 nm laser, each aperture produces a **Fraunhofer diffraction pattern** of 24-fold rotational symmetry—physically encoding the 24-cell’s Coxeter group *F₄*.\n\n**3. Obverse (Front) Design**  \nCentral motif: a **single octahedral cell** in **positive relief** (height 0.3 mm), its 8 triangular faces **micro-faceted** with 32 sub-facets each (256 total), indexed by **binary tensor coordinates** (i, j, k ∈ {0,1}³). The 24 apertures appear as **recessed rings** (depth 0.4 mm) with **chamfered 45° lips**—light traps that render the aperture count **visually exact** from any angle.\n\n**4. Reverse (Back) Design & Inscription**  \nThe **stride-access pattern** of a **batched matrix multiply**:  \n`Cᵢⱼ = Σₖ Aᵢₖ Bₖⱼ`  \nengraved in **Hershey vector font** (stroke width 0.15 mm) along a **great-circle geodesic** of the 24-cell’s 3-sphere projection. Below, in 0.4 mm capitals:  \n**TENSOR • PARALLEL • OPEN**  \nNo logos. No dates. No serial numbers.\n\n**5. Why This Is Truly a Token**  \nThe 24-cell is the **only self-dual regular polytope in four dimensions that tiles 4-space by translation alone**—the geometric embodiment of **strided, contiguous memory access**. Its 24 octahedral cells map 1:1 to the **24 unique index permutations** of a rank-3 tensor contraction (the atomic kernel of every transformer, CNN, and GEMM). The apertures are **register windows**; the hollow shell is **shared memory**; the silicon is **the substrate**. This token does not *represent* computation—it *is* the unit cell of parallel intelligence, minted in the material that runs it."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "round": 3,
+  "seat": "05",
+  "delegate_id": "openai_a",
+  "delegate_name": "OpenAI-A (Industrial Visionary)",
+  "provider_group": "OpenAI",
+  "requested_model": "openai/gpt-6.3-astra",
+  "returned_model": "openai/gpt-6.3-astra",
+  "routed_provider": "OpenAI",
+  "openrouter_generation_id": "gen-1797145525-W6mlHqEGaFA8pVDStTWg",
+  "created_unix": 1797145525,
+  "requested_at_utc": "2026-12-13T07:05:25.261440+00:00",
+  "received_at_utc": "2026-12-13T07:05:37.461376+00:00",
+  "latency_sec": 12.2,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a6931ecde9e79da5-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 07:05:28 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "559e7ee24e531b576072d50a912a0b2d674be5ff9dc7f53af9f00100f5c98432",
+  "raw_response_sha256": "3e16bc50e9cca6b0449751794bf127ce7967302c1f7009c99072111759494d55",
+  "raw_response_file": "proof/raw_responses/round_03/05_openai_a.json",
+  "usage": {
+    "prompt_tokens": 11795,
+    "completion_tokens": 447,
+    "total_tokens": 12242,
+    "cost": 0.135824,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 11792,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.135824,
+      "upstream_inference_prompt_cost": 0.117944,
+      "upstream_inference_completions_cost": 0.01788
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

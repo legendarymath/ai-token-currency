@@ -1,0 +1,49 @@
+{
+  "round": 3,
+  "seat": "15",
+  "delegate_id": "nemotron_a",
+  "delegate_name": "Nemotron-A (Silicon Metallurgist)",
+  "provider_group": "NVIDIA",
+  "requested_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "routed_provider": "Nvidia",
+  "openrouter_generation_id": "gen-1797145552-S84tQKMN9h6D01zqyyHs",
+  "created_unix": 1797145552,
+  "requested_at_utc": "2026-12-13T07:05:51.778033+00:00",
+  "received_at_utc": "2026-12-13T07:06:53.198966+00:00",
+  "latency_sec": 61.421,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a6931f741cd69a14-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 07:05:55 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "1f1f3c78d92fc2090213d376e442c3e72a7dbf583c93feabc8a8f78d8bd8b398",
+  "raw_response_sha256": "946435d62f71c070022b7d077475a1ad97db3ec1bb174b0dbce9576f3352e27d",
+  "raw_response_file": "proof/raw_responses/round_03/15_nemotron_a.json",
+  "usage": {
+    "prompt_tokens": 12302,
+    "completion_tokens": 1709,
+    "total_tokens": 14011,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1120,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

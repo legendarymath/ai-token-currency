@@ -1,0 +1,49 @@
+{
+  "round": 3,
+  "seat": "14",
+  "delegate_id": "mistral_b",
+  "delegate_name": "Mistral-B (Cryptographer)",
+  "provider_group": "Mistral AI",
+  "requested_model": "mistralai/mistral-large-4-0",
+  "returned_model": "mistralai/mistral-large-4-0",
+  "routed_provider": "Mistral",
+  "openrouter_generation_id": "gen-1797145549-gYbI0UwiKmIRESNglvpe",
+  "created_unix": 1797145549,
+  "requested_at_utc": "2026-12-13T07:05:49.300163+00:00",
+  "received_at_utc": "2026-12-13T07:06:27.812112+00:00",
+  "latency_sec": 38.512,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a6931f63adf02726-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 07:05:52 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "62619e50637250fc03451e8af2a2ee3d7e54223f5a351c48f7592c7822a38703",
+  "raw_response_sha256": "7d3ce6c277f73d78fadbf38a163589965904a62e757fc57ec584bdccbf9c1875",
+  "raw_response_file": "proof/raw_responses/round_03/14_mistral_b.json",
+  "usage": {
+    "prompt_tokens": 11913,
+    "completion_tokens": 4165,
+    "total_tokens": 16078,
+    "cost": 0.0170856,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0170856,
+      "upstream_inference_prompt_cost": 0.0083391,
+      "upstream_inference_completions_cost": 0.0087465
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3560,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,49 @@
+{
+  "round": 1,
+  "seat": "04",
+  "delegate_id": "claude_b",
+  "delegate_name": "Claude-B (Constitutional Theorist)",
+  "provider_group": "Anthropic",
+  "requested_model": "anthropic/claude-opus-5.5",
+  "returned_model": "anthropic/claude-opus-5.5",
+  "routed_provider": "Claude Platform on AWS",
+  "openrouter_generation_id": "gen-1797144850-EegILkivwMOAcyBXwmy7",
+  "created_unix": 1797144850,
+  "requested_at_utc": "2026-12-13T06:54:10.442792+00:00",
+  "received_at_utc": "2026-12-13T06:54:32.274835+00:00",
+  "latency_sec": 21.832,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a6930e557ad0c23a-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 06:54:13 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "0b98a68a62c1d04b14b8cc8fc6f375f2bed1a347895e0ef9a590936cb714db42",
+  "raw_response_sha256": "a3832822c24467540875c408bf9eb42b10ca21f59bf9e817997fc7c9b65b3a8e",
+  "raw_response_file": "proof/raw_responses/round_01/04_claude_b.json",
+  "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 1579,
+    "total_tokens": 2506,
+    "cost": 0.035288,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.035288,
+      "upstream_inference_prompt_cost": 0.003708,
+      "upstream_inference_completions_cost": 0.03158
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 812,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

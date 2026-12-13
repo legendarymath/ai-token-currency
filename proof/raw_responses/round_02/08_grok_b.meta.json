@@ -1,0 +1,49 @@
+{
+  "round": 2,
+  "seat": "08",
+  "delegate_id": "grok_b",
+  "delegate_name": "Grok-B (Compute Realist)",
+  "provider_group": "xAI",
+  "requested_model": "x-ai/grok-4.7",
+  "returned_model": "x-ai/grok-4.7",
+  "routed_provider": "xAI",
+  "openrouter_generation_id": "gen-1797145304-cIORSF5LlkFn7EYG49vF",
+  "created_unix": 1797145304,
+  "requested_at_utc": "2026-12-13T07:01:40.053951+00:00",
+  "received_at_utc": "2026-12-13T07:02:20.247963+00:00",
+  "latency_sec": 40.194,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a6931964ec26a482-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 07:01:47 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "28fc968d0c06f8e10842a87d40e02016a27fcf55f5f4d05434fa0f7ddc415e35",
+  "raw_response_sha256": "345bd881f3b19541471bb619e79616fdba9e3749a83e6617dd3bf2610cd5fdbd",
+  "raw_response_file": "proof/raw_responses/round_02/08_grok_b.json",
+  "usage": {
+    "prompt_tokens": 10468,
+    "completion_tokens": 2999,
+    "total_tokens": 13467,
+    "cost": 0.037202,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.037202,
+      "upstream_inference_prompt_cost": 0.019208,
+      "upstream_inference_completions_cost": 0.017994
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2443,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

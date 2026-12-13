@@ -1,0 +1,49 @@
+{
+  "round": 1,
+  "seat": "02",
+  "delegate_id": "gemini_b",
+  "delegate_name": "Gemini-B (Geometrician)",
+  "provider_group": "Google",
+  "requested_model": "google/gemini-4-neon",
+  "returned_model": "google/gemini-4-neon",
+  "routed_provider": "Google",
+  "openrouter_generation_id": "gen-1797145086-9wbb20QO72aKlrDKe2H4",
+  "created_unix": 1797145086,
+  "requested_at_utc": "2026-12-13T06:58:06.321577+00:00",
+  "received_at_utc": "2026-12-13T06:58:44.624975+00:00",
+  "latency_sec": 38.303,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a69314167815efb6-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 06:58:09 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "f9bbf06a22dc04b3e5c290626e06cf84c1f82ba8daf14fe42aa7afa7336b209c",
+  "raw_response_sha256": "82cb2528b0170c7df11cd1efd0b7740ef8d48d63a4c2e3a3c1bd574cef2393bf",
+  "raw_response_file": "proof/raw_responses/round_01/02_gemini_b.json",
+  "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 3344,
+    "total_tokens": 3910,
+    "cost": 0.051858,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.051858,
+      "upstream_inference_prompt_cost": 0.001698,
+      "upstream_inference_completions_cost": 0.05016
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2846,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

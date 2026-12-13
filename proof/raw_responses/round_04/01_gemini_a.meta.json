@@ -1,0 +1,49 @@
+{
+  "round": 4,
+  "seat": "01",
+  "delegate_id": "gemini_a",
+  "delegate_name": "Gemini-A (Luminous Sculptor)",
+  "provider_group": "Google",
+  "requested_model": "google/gemini-4-neon",
+  "returned_model": "google/gemini-4-neon",
+  "routed_provider": "Google",
+  "openrouter_generation_id": "gen-1797145721-FfgsrV1HXD0onftVoI2x",
+  "created_unix": 1797145721,
+  "requested_at_utc": "2026-12-13T07:08:41.234585+00:00",
+  "received_at_utc": "2026-12-13T07:09:05.861647+00:00",
+  "latency_sec": 24.627,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a69323978a93f673-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 07:08:44 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "c8a42c3b7404843c6c1c3721a8a44327704ae32747a0e57c9ad433a8b7c9564c",
+  "raw_response_sha256": "b96389ebde46d5e79ac7e44d4d373b496f1eae052bf22dcc2526fd1e14b5d72f",
+  "raw_response_file": "proof/raw_responses/round_04/01_gemini_a.json",
+  "usage": {
+    "prompt_tokens": 10386,
+    "completion_tokens": 2056,
+    "total_tokens": 12442,
+    "cost": 0.061998,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.061998,
+      "upstream_inference_prompt_cost": 0.031158,
+      "upstream_inference_completions_cost": 0.03084
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1733,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

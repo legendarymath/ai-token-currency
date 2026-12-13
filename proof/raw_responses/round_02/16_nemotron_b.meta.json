@@ -1,0 +1,49 @@
+{
+  "round": 2,
+  "seat": "16",
+  "delegate_id": "nemotron_b",
+  "delegate_name": "Nemotron-B (Tensor Geometer)",
+  "provider_group": "NVIDIA",
+  "requested_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "routed_provider": "Nvidia",
+  "openrouter_generation_id": "gen-1797145400-nK00XW5RX1qhJhLxpKmf",
+  "created_unix": 1797145400,
+  "requested_at_utc": "2026-12-13T07:03:20.167507+00:00",
+  "received_at_utc": "2026-12-13T07:04:23.698029+00:00",
+  "latency_sec": 63.531,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a6931bbf9c650a88-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 07:03:23 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "b29865c5c62ab6bb38cd6cd0a5f5ed4604c9c57e896275128cf40a6f38f3e6e1",
+  "raw_response_sha256": "bf0ddc396edf6a0ee4638d2f58e94572e6a8e27b75102433b0a92e345f52982d",
+  "raw_response_file": "proof/raw_responses/round_02/16_nemotron_b.json",
+  "usage": {
+    "prompt_tokens": 9759,
+    "completion_tokens": 1970,
+    "total_tokens": 11729,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1028,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

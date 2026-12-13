@@ -1,0 +1,7 @@
+{
+  "total_api_calls": 64,
+  "total_prompt_tokens": 566118,
+  "total_completion_tokens": 153287,
+  "total_tokens": 719405,
+  "total_cost_usd": 2.659307
+}

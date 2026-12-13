@@ -1,0 +1,49 @@
+{
+  "round": 4,
+  "seat": "03",
+  "delegate_id": "claude_a",
+  "delegate_name": "Claude-A (Numismatic Historian)",
+  "provider_group": "Anthropic",
+  "requested_model": "anthropic/claude-opus-5.5",
+  "returned_model": "anthropic/claude-opus-5.5",
+  "routed_provider": "Claude Platform on AWS",
+  "openrouter_generation_id": "gen-1797145721-mFXroJMoVnGswowez8uI",
+  "created_unix": 1797145721,
+  "requested_at_utc": "2026-12-13T07:08:41.256676+00:00",
+  "received_at_utc": "2026-12-13T07:08:56.718926+00:00",
+  "latency_sec": 15.462,
+  "attempt": 1,
+  "http_headers": {
+    "cf-ray": "a69323986c735372-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 07:08:44 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "67cc5c6b1c4c51e4a4d45d0fb0dd31f9f2f14f9b4efa845ab0d991954327f60d",
+  "raw_response_sha256": "caa6bffa0acaf0d2cdaaa6e6d7c042c875266a9b4691ee9f7a5971e22a6a27b8",
+  "raw_response_file": "proof/raw_responses/round_04/03_claude_a.json",
+  "usage": {
+    "prompt_tokens": 16474,
+    "completion_tokens": 1401,
+    "total_tokens": 17875,
+    "cost": 0.093916,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.093916,
+      "upstream_inference_prompt_cost": 0.065896,
+      "upstream_inference_completions_cost": 0.02802
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 905,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

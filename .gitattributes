@@ -1,0 +1,10 @@
+# Preserve exact byte-for-byte line endings for SHA-256 cryptographic proof verification across all OSes
+proof/** -text
+data/** -text
+transcripts/** -text
+DEBATE_TRANSCRIPT.md -text
+*.json -text
+*.sha256 -text
+*.svg -text
+*.jpg binary
+*.png binary

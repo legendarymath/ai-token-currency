@@ -1,0 +1,49 @@
+{
+  "round": 1,
+  "seat": "10",
+  "delegate_id": "deepseek_b",
+  "delegate_name": "DeepSeek-B (Proof Theorist)",
+  "provider_group": "DeepSeek",
+  "requested_model": "deepseek/deepseek-v4-pro-0813",
+  "returned_model": "deepseek/deepseek-v4-pro-0813",
+  "routed_provider": "Wafer",
+  "openrouter_generation_id": "gen-1797144945-m9tWPkOUvsjVaZHYpsy9",
+  "created_unix": 1797144945,
+  "requested_at_utc": "2026-12-13T06:55:44.895590+00:00",
+  "received_at_utc": "2026-12-13T06:55:49.893787+00:00",
+  "latency_sec": 4.998,
+  "attempt": 4,
+  "http_headers": {
+    "cf-ray": "a69310a2491d5378-CLE",
+    "content-type": "application/json",
+    "date": "Sun, 13 Dec 2026 06:55:48 GMT",
+    "server": "cloudflare"
+  },
+  "request_sha256": "afd58f1653eba767b3906be69389caa29d752591022f5efe0c2a920cc55af15a",
+  "raw_response_sha256": "0771c8df85bfce55f59ea8457d884d153d24453118acd86b6c55a2a87fd1a356",
+  "raw_response_file": "proof/raw_responses/round_01/10_deepseek_b.json",
+  "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 548,
+    "total_tokens": 1081,
+    "cost": 0.00276681,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00276681,
+      "upstream_inference_prompt_cost": 0.00041041,
+      "upstream_inference_completions_cost": 0.0023564
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}
