@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ai_token_icon.svg" width="96" height="96" alt="Official AI Token Symbol ◈" />
+  <img src="assets/ai_token_obverse_2d_transparent.png" width="160" height="160" alt="Official AI Token (◈) — 2D Transparent Emblem" />
 </p>
 
 <h1 align="center">◈ THE AI TOKEN</h1>
@@ -44,6 +44,8 @@ Generated directly from code ([`scripts/generate_exact_svg.py`](scripts/generate
 
 ![Mathematically Exact 2D SVG Specification](assets/ai_token_2d_exact.svg)
 
+- Transparent 2D Emblem PNG (`1024×1024` lossless RGBA): [`assets/ai_token_obverse_2d_transparent.png`](assets/ai_token_obverse_2d_transparent.png)
+- Standalone 1:1 Obverse Portrait: [`assets/final_ai_token_obverse.jpg`](assets/final_ai_token_obverse.jpg)
 - Standalone 2D Currency Mark SVG: [`assets/ai_token_icon.svg`](assets/ai_token_icon.svg)
 - Full Exact Mathematical SVG Blueprint: [`assets/ai_token_2d_exact.svg`](assets/ai_token_2d_exact.svg)
 
@@ -192,7 +194,9 @@ ai-token-currency/
 │   └── round_04_ratification_ballot.md      # Navigable Round 4 transcript + TOC
 ├── assets/
 │   ├── final_ai_token_ratified.jpg          # Final 3D flagship studio hero render
+│   ├── final_ai_token_obverse.jpg           # Standalone 1:1 macro portrait of obverse
 │   ├── final_ai_token_context_string.jpg    # Context Window Strung Edition (5 tokens on silk cord)
+│   ├── ai_token_obverse_2d_transparent.png  # Lossless 1024×1024 transparent 2D obverse emblem
 │   ├── ai_token_2d_orthographic.jpg         # Official 2D orthographic plate & 16px currency mark
 │   ├── ai_token_2d_exact.svg                # Mathematically exact 2D SVG (128 Voronoi / Delaunay / F₁₂)
 │   ├── ai_token_icon.svg                    # Standalone 2D minimalist currency mark (◈)
